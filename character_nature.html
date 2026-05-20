@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Мышевская Елизавета</title>
+        <style>
+            body {
+                background-color: #ffffff;
+                color: #000000;
+                margin: 0;
+                padding: 0;
+                font-family: Georgia, 'Times New Roman', Times, serif;
+                padding-top: 280px; /* ОТСТУП ДЛЯ ФИКСИРОВАННОГО HEADER */
+            }
+
+            body::before {
+                content: '';
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 150px;
+                background-color: #000000;
+                z-index: 1000;
+            }
+
+            body::after {
+                content: '';
+                position: fixed;
+                top: 20px;
+                left: 0;
+                width: 50%;
+                height: 250px;
+                background-color: #000000;
+                z-index: 1000;
+            }
+
+            /* ФИКСИРОВАННЫЙ HEADER */
+            .fixed-header {
+                position: fixed; /* ФИКСИРУЕМ */
+                top: 0; /* ПРИЖИМАЕМ К ВЕРХУ */
+                left: 0;
+                width: 100%; /* НА ВСЮ ШИРИНУ */
+                z-index: 1001; /* ВЫШЕ ЧЕРНЫХ ФОНОВ */
+                padding-top: 0rem;
+            }
+
+            /* ЛОГОТИП И НАВИГАЦИЯ В ОДНОЙ СТРОКЕ КАК ВО ВТОРОМ ПРИМЕРЕ */
+            .header-container {
+                position: relative;
+                z-index: 1001;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                width: 90%;
+                max-width: 1200px;
+                margin: 10 auto;
+                padding: 0 1rem;
+            }
+
+            .logo {
+                max-height: 100px;
+                width: auto;
+            }
+
+            nav {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: flex-end;
+                width: 1000px;
+                gap: .7rem;
+                margin: 0;
+            }
+
+            nav a {
+                color: #ffffff;
+                text-decoration: none;
+                padding: 1rem;
+                white-space: nowrap;
+            }
+
+            /* ЗАГОЛОВОК "КОНЦЕПЦИЯ" ТАКЖЕ ФИКСИРОВАННЫЙ */
+            .page-title {
+                position: relative;
+                z-index: 1001;
+                color: #ffffff;
+                text-align: left;
+                font-size: 5rem;
+                margin: 1.5rem auto 0 0 0;
+                letter-spacing: 0.1rem;
+                width: auto;
+                max-width: none;
+                padding-left: 0;
+                clear: both;
+            }
+
+
+            table {
+                width: 90%;
+                margin: 30px auto;
+                border-collapse: collapse;
+            }
+
+            th, td {
+                border: 5px solid #000000;
+                padding: 10px;
+                text-align: left;
+            }
+
+            th {
+                background-color: rgb(0, 0, 0);;
+                color: rgb(251, 90, 9);
+            }
+
+        </style>
+    </head>
+    <body>
+        <!-- ФИКСИРОВАННЫЙ HEADER -->
+        <div class="fixed-header">
+            <!-- ЛОГОТИП И НАВИГАЦИЯ В ОДНОЙ СТРОКЕ -->
+            <div class="header-container">
+                <img src="images/RCA2.png" alt="Логотип" class="logo">
+                <nav>
+                    <a href="index.html">Мой выбор</a>
+                    <a href="custom_model.html">Пользовательская модель</a>
+                    <a href="spectator_model.html">Зрительская модель</a>
+                    <a href="strategy.html">Стратегия</a>
+                    <a href="concept.html">Концепция</a>
+                    <a href="character_nature.html">Характер и природа</a>
+                    <a href="composition_elements.html">Элементы композиции</a>
+                    <a href="site_analysis.html">Анализ сайта</a>
+                    <a href="navigation.html">Навигация</a>
+                    <a href="zones.html">Зоны</a>
+                </nav>
+            </div>
+
+            <!-- ЗАГОЛОВОК "КОНЦЕПЦИЯ" -->
+            <div style="clear: both; padding-left: 1rem;">
+                <h1 class="page-title">Возможности</h1>
+            </div>
+        </div>
+        <br>
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 20%;">Характер</th>
+                    <th>Природа</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td >Информация о направлениях</td>
+                    <td> На сайте представлена таблица c возможными программами. Также есть кнопки для выбора уровня занятости.
+                    Представлены фотографии и контактная информация</td>
+                </tr>
+                <tr>
+                    <td > О студентах</td>
+                    <td>На сайте представлено текстовое описание, фотографии, ссылким на социальные сети и статистика.</td>
+                </tr>
+                <tr>
+                    <td >Мероприятия</td>
+                    <td>На сайте используются фотографии с мероприятий, текстовое описание. Регулярно публикуются данные о предстоящих и прошедших событиях — от академических активностей
+                    (лекций, практических семинаров, мастер-классов) до творческих встреч.</td>
+                </tr>
+                <tr>
+                    <td >Бизнес</td>
+                    <td>На сайте используются фотографии с описанием проектов, таблица с информацией "как улучшить свою работу" и новости.</td>
+                </tr>
+                <tr>
+                    <td >Изучение</td>
+                    <td>На сайте используются фотографии с различными описаниями, таблица с исследовательскими центрами, таблица со школами,
+                    таблица с исследовательскими группами и кластерами и графа, где можно задать свой вопрос.</td>
+                </tr>
+                <tr>
+                    <td >Витрина</td>
+                    <td>На сайте используются фотографии и видеоряд с различными описаниями. Также ссылки на соцсети для просмотра видео и
+                    фотогалеря с работами студентов.</td>
+                </tr>
+                <tr>
+                    <td >Об RCA</td>
+                    <td>На сайте используются фотографии с текстовым описанием. Также есть таблица с более детальным изчением RCA.</td>
+                </tr>
+                <tr>
+                    <td >Сотрудники</td>
+                    <td>На сайте используется таблица с фотографиями преподавателей и текстовым описанием (указаны: фамилия, имя, должность)</td>
+                </tr>
+                <tr>
+                    <td >Контакты</td>
+                    <td>На сайте используется таблица с контактами школ в разных городах.</td>
+                </tr>
+            </tbody>
+        </table>
+        <br>
+        <br>
+        <br>
+        <footer style="
+    background-color: #000000;
+    color: #ffffff;
+    font-size: 1rem;
+    display: flex;
+    justify-content: flex-start;
+    align-items: left;
+    gap: 1rem;
+    white-space: nowrap;
+    padding: 1rem 1rem; /* Отступы сверху/снизу и по краям */
+    width: 100%;
+    box-sizing: border-box; /* Учитываем padding в ширине */
+">
+            <span style="color: #fb5a09;">Мышевская Елизавета</span>
+            <span>2 подгруппа</span>
+            <span>2025 год</span>
+            <span>Факультет искусств</span>
+            <span>Графический дизайн</span>
+            <span>Мультимедийные технологии в дизайне</span>
+            <span>Преподаватель:</span>
+            <span style="color: #fb5a09;">Зырянова Анна Александровна</span>
+        </footer>
+        <br>
+        <br>
+    </body>
+</html>
